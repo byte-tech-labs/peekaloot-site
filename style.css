@@ -12,7 +12,7 @@ a{color:var(--link)}a:focus-visible,summary:focus-visible{outline:3px solid #f2a
 nav{display:flex;gap:24px;font-weight:700}nav a{padding:10px 0}
 .short{background:var(--card);border-radius:22px;padding:18px 22px;margin:20px 0}.short p{margin:0}
 li{margin-bottom:8px}ul{padding-left:24px}
-details{background:var(--card);border-radius:18px;margin-bottom:12px;padding:4px 20px}summary{font-weight:700;padding:12px 0;cursor:pointer}details p{margin:0 0 16px}
+details{background:var(--card);border-radius:18px;margin-bottom:12px;padding:4px 20px}summary{font-weight:700;padding:12px 0;cursor:pointer}details p{margin:0 0 16px}details ul{margin-top:0}
 .mail{display:inline-block;background:#f2a22b;color:#2b2140;font-weight:800;text-decoration:none;border-radius:30px;padding:13px 26px;overflow-wrap:anywhere}
 footer{color:var(--soft);font-size:16px}
 @media(max-width:480px){header img{height:100px}}
